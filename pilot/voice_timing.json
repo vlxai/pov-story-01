@@ -1,0 +1,136 @@
+{
+ "voice_engine": "edge-tts",
+ "voices": {
+  "narrator": {
+   "voice": "ar-SA-HamedNeural",
+   "rate": "+10%",
+   "pitch": "+0Hz"
+  },
+  "omar": {
+   "voice": "ar-IQ-BasselNeural",
+   "rate": "+6%",
+   "pitch": "-2Hz"
+  },
+  "umm": {
+   "voice": "ar-IQ-RanaNeural",
+   "rate": "+6%",
+   "pitch": "+2Hz"
+  }
+ },
+ "lead": 0.7,
+ "total": 56.994,
+ "phrases": [
+  {
+   "id": "P01",
+   "speaker": "narrator",
+   "text": "العاشرةُ ليلًا.",
+   "start": 0.7,
+   "end": 2.86,
+   "words": []
+  },
+  {
+   "id": "P02",
+   "speaker": "narrator",
+   "text": "صورةٌ من ابنِ عمِّك: شاحنُك، وعليه اسمُك.",
+   "start": 3.21,
+   "end": 7.578,
+   "words": []
+  },
+  {
+   "id": "P03",
+   "speaker": "narrator",
+   "text": "قلتَ: مزحة.",
+   "start": 7.878,
+   "end": 9.966,
+   "words": []
+  },
+  {
+   "id": "P04",
+   "speaker": "narrator",
+   "text": "أعطيتَ صديقَك قلمَك.",
+   "start": 10.366,
+   "end": 12.91,
+   "words": []
+  },
+  {
+   "id": "P05",
+   "speaker": "narrator",
+   "text": "بعدَ ساعةٍ عاد… وعلى جانبِه الاسمُ نفسُه.",
+   "start": 13.21,
+   "end": 17.89,
+   "words": []
+  },
+  {
+   "id": "P06",
+   "speaker": "omar",
+   "text": "واللهِ ما كتبتُه!",
+   "start": 18.24,
+   "end": 20.4,
+   "words": []
+  },
+  {
+   "id": "P07",
+   "speaker": "narrator",
+   "text": "جرّبتَ كاسةَ شاي.",
+   "start": 20.8,
+   "end": 23.176,
+   "words": []
+  },
+  {
+   "id": "P08",
+   "speaker": "narrator",
+   "text": "أعطيتَها أمَّ صباح… وطلعَ الاسمُ على الزجاج.",
+   "start": 23.476,
+   "end": 28.636,
+   "words": []
+  },
+  {
+   "id": "P09",
+   "speaker": "umm",
+   "text": "شوفي! اسمُك على الكاسة!",
+   "start": 28.936,
+   "end": 32.776,
+   "words": []
+  },
+  {
+   "id": "P10",
+   "speaker": "narrator",
+   "text": "كشطتَ الاسمَ بالسكين… فرجعَ أوضح.",
+   "start": 33.176,
+   "end": 37.688,
+   "words": []
+  },
+  {
+   "id": "P11",
+   "speaker": "narrator",
+   "text": "ولمّا رجّعتَ الكاسة… ذابَ مثلَ الملح.",
+   "start": 38.038,
+   "end": 42.382,
+   "words": []
+  },
+  {
+   "id": "P12",
+   "speaker": "narrator",
+   "text": "فهمتَ القاعدة: يُمحى فقط إذا رجعَ إليك.",
+   "start": 42.782,
+   "end": 46.814,
+   "words": []
+  },
+  {
+   "id": "P13",
+   "speaker": "narrator",
+   "text": "لكن على الطاولة… ظرفٌ لم تعطِه لأحد.",
+   "start": 47.264,
+   "end": 51.824,
+   "words": []
+  },
+  {
+   "id": "P14",
+   "speaker": "narrator",
+   "text": "وعليه اسمُك. فمَن كتبَه؟",
+   "start": 52.174,
+   "end": 55.894,
+   "words": []
+  }
+ ]
+}
