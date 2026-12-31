@@ -165,9 +165,9 @@ export const S06: React.FC<SP> = ({dur, ph}) => {
       </g>}
       html={<>
         <Tag x={120} y={110} at={0} text="شكد غرض أعطيت بحياتك؟" color="#cfc4f2" size={40} />
-        <Tag x={520} y={850} at={p1} text="جاكيت علي" color="#ffe2a6" size={34} />
-        <Tag x={960} y={850} at={p1 + 8} text="كتاب حسنين" color="#ffe2a6" size={34} />
-        <Tag x={1340} y={850} at={p1 + 16} text="سماعات بنت خالتك" color="#ffe2a6" size={34} />
+        <Tag x={520} y={730} at={p1} text="جاكيت علي" color="#ffe2a6" size={34} />
+        <Tag x={960} y={730} at={p1 + 8} text="كتاب حسنين" color="#ffe2a6" size={34} />
+        <Tag x={1340} y={730} at={p1 + 16} text="سماعات بنت خالتك" color="#ffe2a6" size={34} />
         <Tag x={560} y={230} at={p3} text="الحل: رجّع كل شي" color="#9dffc7" size={48} />
       </>} />
   );
@@ -208,7 +208,7 @@ export const S08: React.FC<SP> = ({dur, ph}) => {
       html={<>
         <Bubble x={110} y={110} w={860} at={p2} out={p3 - 2} name="أمك" text="هذا الظرف؟ عطيته أم صباح أمس، حطيت فيه وصفة الدوا." kind="talk" />
         <Bubble x={1130} y={140} w={640} at={p3} out={p5 - 2} name="أنت" text="شلون؟ أنا أعطيتك إياه قبل شهر." kind="talk" />
-        <ChalkText x={460} y={860} w={1000} at={p5} text="يعني الاسم… يمشي" size={64} color="#86ccff" />
+        <ChalkText x={460} y={740} w={1000} at={p5} text="يعني الاسم… يمشي" size={64} color="#86ccff" />
       </>} />
   );
 };
@@ -226,7 +226,7 @@ export const S09: React.FC<SP> = ({dur, ph}) => {
         <Tag x={120} y={100} at={0} text="كيس تمر" color="#ffe2a6" size={38} />
         <Tag x={120} y={180} at={A(ph, 1)} text="رغيف… كاسة… حلاوة" color="#ffe2a6" size={38} />
         <Tag x={1180} y={100} at={A(ph, 3)} text="أي واحد يستلم منك → كل شي يعطيه" color="#86ccff" size={36} />
-        <Tag x={620} y={940} at={A(ph, 4)} text="بقعة حبر تمشي بالزقاق" color="#ffc46b" size={42} />
+        <Tag x={620} y={760} at={A(ph, 4)} text="بقعة حبر تمشي بالزقاق" color="#ffc46b" size={42} />
       </>} />
   );
 };
@@ -349,7 +349,7 @@ export const S14: React.FC<SP> = ({dur, ph}) => {
         <Tag x={120} y={110} at={0} text="طابور على زيت ودقيق" color="#cfc4f2" size={38} />
         <Tag x={1100} y={110} at={A(ph, 1)} text="«على اسم حسن… والباقي بعدين»" color="#ffe2a6" size={34} />
         <Tag x={420} y={250} at={p4} text="يطبع… مو يحفر" color="#ffb0a0" size={44} />
-        <ChalkText x={380} y={860} w={1160} at={p5} text="اسمك… صار عملة" size={80} color="#ffc46b" />
+        <ChalkText x={380} y={740} w={1160} at={p5} text="اسمك… صار عملة" size={80} color="#ffc46b" />
       </>} />
   );
 };
@@ -374,7 +374,7 @@ export const S15: React.FC<SP> = ({dur, ph}) => {
         <Bubble x={100} y={100} w={860} at={p1} out={p2 - 2} name="أبو صفاء" text="شنو خايف؟ اسمك صار ضمان، وأنا اللي أبيع على اسمك." kind="talk" />
         <Bubble x={1080} y={140} w={640} at={p2} out={p3 - 2} name="أنت" text="أنا ما أعطيتك لا رغيف ولا دوا." kind="talk" />
         <Bubble x={100} y={100} w={660} at={p3} out={p4 - 2} name="أبو صفاء" text="ومين قال إني أكتبه؟ أنا أطبع." kind="talk" />
-        <ChalkText x={100} y={840} w={1100} at={p4} text="للاسم قانون… وللاسم مزوّرين" size={60} color="#ffc46b" />
+        <ChalkText x={100} y={720} w={1100} at={p4} text="للاسم قانون… وللاسم مزوّرين" size={60} color="#ffc46b" />
       </>} />
   );
 };
@@ -397,7 +397,7 @@ export const S16: React.FC<SP> = ({dur, ph}) => {
         <Tag x={120} y={110} at={p1} text="ينذوب؟" color="#86ccff" size={42} />
         <Tag x={120} y={110} at={p2} out={p3} text="ما ذاب." color="#ff9b8a" size={50} />
         <Tag x={120} y={110} at={p3} out={p4} text="ولا مرة ثانية…" color="#cfc4f2" size={40} />
-        <ChalkText x={160} y={800} w={1500} at={p4} text="الحقيقي يرجع… والمزوّر ما ينمحي" size={64} color="#ffc46b" />
+        <ChalkText x={160} y={680} w={1500} at={p4} text="الحقيقي يرجع… والمزوّر ما ينمحي" size={64} color="#ffc46b" />
       </>} />
   );
 };
@@ -424,7 +424,7 @@ export const S17: React.FC<SP> = ({dur, ph}) => {
         <div style={{position: 'absolute', left: 660, top: 150, direction: 'rtl', opacity: rm(f, p2, p2 + 12)}}>
           <div style={{fontFamily: '"Noto Kufi Arabic",sans-serif', fontWeight: 900, fontSize: 150, color: '#ffc46b'}}>٢٢<span style={{color: '#6b628f'}}> / ٣٠</span></div>
         </div>
-        <Tag x={620} y={880} at={p3} text="وبقيت ثلاثة" color="#ff9b8a" size={52} />
+        <Tag x={620} y={760} at={p3} text="وبقيت ثلاثة" color="#ff9b8a" size={52} />
       </>} />
   );
 };
@@ -445,7 +445,7 @@ export const S18: React.FC<SP> = ({dur, ph}) => {
       html={<>
         <Bubble x={110} y={110} w={820} at={p3} out={p4 - 2} name="أم صباح" text="ابني ياخذه بالليل. الجو بارد، وما عنده غيره." kind="talk" />
         <Bubble x={1000} y={130} w={720} at={p4} name="أنت" text="لازم يرجع… إذا ما رجع، اسمي ما يرجعلي." kind="whisper" />
-        <Tag x={620} y={930} at={p5} text="سكتوا…" color="#cfc4f2" size={42} />
+        <Tag x={620} y={760} at={p5} text="سكتوا…" color="#cfc4f2" size={42} />
       </>} />
   );
 };
@@ -470,11 +470,11 @@ export const S19: React.FC<SP> = ({dur, ph}) => {
       </g>}
       html={<>
         <Tag x={120} y={110} at={0} text="ورقة التسجيل" color="#cfc4f2" size={38} />
-        <Tag x={1000} y={880} at={p2} text="الورقة بيضة" color="#ff9b8a" size={46} />
+        <Tag x={1000} y={760} at={p2} text="الورقة بيضة" color="#ff9b8a" size={46} />
         <Bubble x={1050} y={60} w={520} at={p4} out={p5 - 2} name="الموظف" text="اسمك منو؟" kind="talk" />
         <Bubble x={110} y={240} w={460} at={p5} out={p6 - 2} name="أنت" text="حسن." kind="talk" />
         <Bubble x={1050} y={60} w={620} at={p5 + 12} name="الموظف" text="أنا ما أشوف شي." kind="talk" />
-        <ChalkText x={380} y={870} w={1160} at={p6} text="الاسم بدا يكمل برّه" size={66} color="#ffc46b" />
+        <ChalkText x={380} y={750} w={1160} at={p6} text="الاسم بدا يكمل برّه" size={66} color="#ffc46b" />
       </>} />
   );
 };
@@ -496,7 +496,7 @@ export const S20: React.FC<SP> = ({dur, ph}) => {
         <ChalkText x={560} y={110} w={800} at={p1} text="دفتر الحارة" size={44} color="#cfc4f2" />
         <ChalkText x={620} y={250} w={680} at={p2} text="الحجية" size={84} color="#ffd98a" />
         <Bubble x={100} y={110} w={900} at={p5} name="الحاج عبود" text="اسمك على كل باب… واسمك منكسر." kind="talk" />
-        <Tag x={1000} y={880} at={p3} text="كانت تعرف الثمن" color="#ffe2a6" size={36} />
+        <Tag x={1000} y={760} at={p3} text="كانت تعرف الثمن" color="#ffe2a6" size={36} />
       </>} />
   );
 };
@@ -601,7 +601,7 @@ export const S24: React.FC<SP> = ({dur, ph}) => {
           <ChalkText x={360} y={120} w={1200} at={p3} text="هذا اسمي… يضل على اللي يحتاجونه" size={66} color="#ffc46b" />
         </> : <>
           <Tag x={120} y={110} at={p4} text="ورقة التسجيل" color="#cfc4f2" size={38} />
-          <Tag x={660} y={860} at={p5} text="وكتبت: حسن… وما طلع شي" color="#ff9b8a" size={48} />
+          <Tag x={660} y={740} at={p5} text="وكتبت: حسن… وما طلع شي" color="#ff9b8a" size={48} />
         </>}
       </>} />
   );
@@ -702,7 +702,7 @@ export const S28: React.FC<SP> = ({dur, ph}) => {
       </g>}
       html={<>
         <Tag x={120} y={110} at={0} text="ورقة الحضور" color="#cfc4f2" size={38} />
-        <Tag x={700} y={860} at={A(ph, 1)} text="الطالب: فراغ" color="#ff9b8a" size={48} />
+        <Tag x={700} y={740} at={A(ph, 1)} text="الطالب: فراغ" color="#ff9b8a" size={48} />
         <Bubble x={1180} y={110} w={460} at={p2} out={p3 - 2} name="المدرّس" text="اسمك؟" kind="talk" />
         <Bubble x={110} y={120} w={420} at={p3} out={p4 - 2} name="أنت" text="حسن." kind="talk" />
         <Bubble x={980} y={110} w={720} at={p4} name="المدرّس" text="الطالب بلا اسم… ما يقدر يمتحن." kind="talk" />
@@ -727,7 +727,7 @@ export const S29: React.FC<SP> = ({dur, ph}) => {
       html={<>
         <Tag x={120} y={110} at={0} text="ورقة من خمسة عشر بيت" color="#9dffc7" size={40} />
         <Bubble x={110} y={130} w={880} at={p3} out={p4 - 2} name="الحاج عبود" text="إذا اسمك مو بالورقة الرسمية… حطه بورقتنا." kind="talk" />
-        <ChalkText x={760} y={820} w={900} at={p4} text="«الطالب حسن… اسمه عندنا»" size={56} color="#ffe2a6" />
+        <ChalkText x={760} y={700} w={900} at={p4} text="«الطالب حسن… اسمه عندنا»" size={56} color="#ffe2a6" />
         <Bubble x={980} y={110} w={640} at={p5} name="المدرّس" text="الطالب حسن. مسموح." kind="talk" />
       </>} />
   );
