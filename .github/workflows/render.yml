@@ -13,7 +13,7 @@ on:
         default: ''
       release:
         description: 'Release tag holding the source bundle (used in sync mode)'
-        default: 'src-v2'
+        default: 'src-v3'
 
 permissions:
   contents: write
@@ -32,7 +32,7 @@ jobs:
         env:
           REL: ${{ inputs.release }}
         run: |
-          TAG="${REL:-src-v2}"
+          TAG="${REL:-src-v3}"
           echo "importing release tag: $TAG"
           curl -L --fail -o /tmp/src.tar.gz "https://github.com/vlxai/pov-story-01/releases/download/${TAG}/pov-story-01-src.tar.gz"
           tar xzf /tmp/src.tar.gz -C .
@@ -92,7 +92,7 @@ jobs:
       - name: Narration + timing
         if: inputs.mode != 'sync'
         env:
-          LENGTH_SCALE: '1.0'
+          LENGTH_SCALE: '0.82'
         run: python scripts/tts.py
 
       - name: Preview stills
