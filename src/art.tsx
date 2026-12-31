@@ -912,8 +912,8 @@ export const PhonePhoto: React.FC<{x: number; y: number; s?: number; frame?: num
     <g transform="translate(0,-110)">
       <Thing kind="charger" x={0} y={0} s={1.15} rot={-8} showName={1} glow={0.7} frame={frame} />
     </g>
-    <rect x={-120} y={-160} width={240} height={60} rx={18} fill="#3a3366" />
-    <text x={0} y={-118} textAnchor="middle" fontFamily={FONT_BODY} fontWeight={700} fontSize={28} fill="#e7dcff">شوف الشاحن</text>
+    <rect x={-150} y={74} width={300} height={58} rx={18} fill="#3a3366" />
+    <text x={0} y={114} textAnchor="middle" fontFamily={FONT_BODY} fontWeight={700} fontSize={28} fill="#e7dcff">شوف الشاحن</text>
   </g>
 );
 

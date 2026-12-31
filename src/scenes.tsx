@@ -336,7 +336,7 @@ export const S14: React.FC<SP> = ({dur, ph}) => {
         {[[470, 600, 0.6], [820, 640, 0.66]].map(([x, y, s], i) => (
           <Thing key={i} kind="box" x={x} y={y} s={s} stamp showName={rm(f, p2 + i * 10, p2 + 14 + i * 10)} frame={f} />
         ))}
-        <g transform={`translate(1220,${stampY})`}>
+        <g transform={`translate(1150,${stampY})`}>
           <rect x={-40} y={0} width={80} height={30} rx={6} fill="#7a1f1f" stroke={C.ink} strokeWidth={8} />
           <rect x={-14} y={-70} width={28} height={70} rx={8} fill="#4a3324" stroke={C.ink} strokeWidth={8} />
           <circle cx={0} cy={-78} r={22} fill="#4a3324" stroke={C.ink} strokeWidth={8} />
@@ -472,7 +472,7 @@ export const S19: React.FC<SP> = ({dur, ph}) => {
         <Tag x={120} y={110} at={0} text="ورقة التسجيل" color="#cfc4f2" size={38} />
         <Tag x={1000} y={880} at={p2} text="الورقة بيضة" color="#ff9b8a" size={46} />
         <Bubble x={1050} y={60} w={520} at={p4} out={p5 - 2} name="الموظف" text="اسمك منو؟" kind="talk" />
-        <Bubble x={110} y={120} w={460} at={p5} out={p6 - 2} name="أنت" text="حسن." kind="talk" />
+        <Bubble x={110} y={240} w={460} at={p5} out={p6 - 2} name="أنت" text="حسن." kind="talk" />
         <Bubble x={1050} y={60} w={620} at={p5 + 12} name="الموظف" text="أنا ما أشوف شي." kind="talk" />
         <ChalkText x={380} y={870} w={1160} at={p6} text="الاسم بدا يكمل برّه" size={66} color="#ffc46b" />
       </>} />
@@ -793,21 +793,21 @@ export const S32: React.FC<SP> = ({dur, ph}) => {
       svg={<g>
         <Street frame={f} lit={0} pharm={0} lamp={0} showLamp={false} dim={0.7} />
         <GateDoor x={960} y={940} s={0.88} glow={0.5} frame={f} />
-        <rect x={-200} y={-200} width={2320} height={1480} fill="rgba(5,3,18,0.5)" />
+        <rect x={-200} y={-200} width={2320} height={1480} fill="rgba(5,3,18,0.58)" />
         {f > p1 && <>
           <Thing kind="bread" x={300} y={300} s={0.6} showName={1} glow={0.3} frame={f} />
           <Thing kind="inhaler" x={1630} y={300} s={0.7} showName={1} glow={0.3} frame={f} />
         </>}
       </g>}
       html={<>
-        <ChalkText x={160} y={470} w={1600} at={p2} text="اسمك على كل شي… وإنت ورقة بلا اسم" size={54} color="#cfc4f2" />
-        <ChalkText x={160} y={560} w={1600} at={p4} text="والسؤال مو شنو صار بالاسم" size={62} color="#f3ecdb" />
-        <ChalkText x={140} y={660} w={1640} at={p5} text="شنو أول شي تعطيه… وشنو آخر شي تتراجع عنه؟" size={64} color="#ffc46b" />
-        <div style={{position: 'absolute', left: 0, right: 0, bottom: 180, textAlign: 'center', opacity: rm(f, p5 + 40, p5 + 60), direction: 'rtl'}}>
-          <span style={{fontFamily: '"Noto Kufi Arabic",sans-serif', fontWeight: 900, fontSize: 46, color: '#fff3d6'}}>ماذا لو؟</span>
-          <span style={{fontFamily: '"Noto Naskh Arabic",serif', fontWeight: 700, fontSize: 38, color: '#cfc4f2'}}>  —  الحلقة الأولى: اسمك على كل شي</span>
+        <ChalkText x={160} y={330} w={1600} at={p2} text="اسمك على كل شي… وإنت ورقة بلا اسم" size={52} color="#cfc4f2" />
+        <ChalkText x={160} y={430} w={1600} at={p4} text="والسؤال مو شنو صار بالاسم" size={58} color="#f3ecdb" />
+        <ChalkText x={160} y={520} w={1600} at={p5} text="شنو أول شي تعطيه…" size={72} color="#ffc46b" />
+        <ChalkText x={160} y={620} w={1600} at={p5 + 8} text="وشنو آخر شي تتراجع عنه؟" size={72} color="#ffc46b" />
+        <div style={{position: 'absolute', left: 0, right: 0, bottom: 170, textAlign: 'center', opacity: rm(f, p5 + 40, p5 + 60), direction: 'rtl'}}>
+          <span style={{fontFamily: '"Noto Kufi Arabic",sans-serif', fontWeight: 900, fontSize: 44, color: '#fff3d6'}}>ماذا لو؟</span>
+          <span style={{fontFamily: '"Noto Naskh Arabic",serif', fontWeight: 700, fontSize: 36, color: '#cfc4f2'}}>  —  الحلقة الأولى: اسمك على كل شي</span>
         </div>
-        <TitleCard at={p5 + 20} line1="ماذا لو انطبع اسمك" line2="على كل شي تعطيه؟" sub="" />
       </>} />
   );
 };

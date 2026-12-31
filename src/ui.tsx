@@ -40,7 +40,7 @@ export const Vignette: React.FC = () => (
 );
 
 const SPEAKERS: Record<string, string> = {
-  leila: 'د. ليلى', abu_safaa: 'أبو صفاء', zainab: 'زينب', kid: 'ولد أم صباح', you: 'أنت', mother: 'أمك',
+  leila: 'د. ليلى', sajjad: 'سجاد', abu_safaa: 'أبو صفاء', zainab: 'زينب', kid: 'ولد أم صباح', you: 'أنت', mother: 'أمك',
 };
 
 export const Captions: React.FC = () => {

@@ -21,8 +21,8 @@ os.chdir(ROOT)
 FPS = 30
 SR = 48000
 LEAD = 1.2
-GAP = 0.40
-SCENE_GAP = 0.30
+GAP = 0.28
+SCENE_GAP = 0.25
 TAIL = 3.2
 PIPER_MODEL = os.environ.get("PIPER_MODEL", "models/ar_JO-kareem-medium.onnx")
 LENGTH_SCALE = os.environ.get("LENGTH_SCALE", "1.0")
