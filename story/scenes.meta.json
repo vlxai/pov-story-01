@@ -1,0 +1,714 @@
+[
+ {
+  "id": "S01",
+  "key": "charger_photo",
+  "chapter": "الشاحن",
+  "visual": "غرفة مظلمة: هاتف يضيء بصورة شاحن أبيض محفور عليه «حسن»؛ كلمة «منو حفر الاسم؟» تبقى معلقة.",
+  "assets": [
+   {
+    "id": "bg_room_night",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_phone",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_charger",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "engraved_name",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "يثبت الفرضية: شيء أعطيته صار عليه اسمك"
+ },
+ {
+  "id": "S02",
+  "key": "pen_engraved",
+  "chapter": "القلم",
+  "visual": "مكتب الجامعة: قلم أزرق يُتفحص، وعلى جنبه نفس الحفر «حسن».",
+  "assets": [
+   {
+    "id": "bg_desk",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_pen",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "engraved_name",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "القاعدة تتكرر مع غرض ثانٍ"
+ },
+ {
+  "id": "S03",
+  "key": "tea_glass",
+  "chapter": "كاسة الشاي",
+  "visual": "من الشباك: أم صباح تستلم كاسة شاي، والاسم يتكوّن على الزجاج مثل الصقيع.",
+  "assets": [
+   {
+    "id": "bg_window_view",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_umm",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_glass",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "engraved_name",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الاسم يظهر لحظة الاستلام، لا لحظة الصنع"
+ },
+ {
+  "id": "S04",
+  "key": "erase_fail",
+  "chapter": "الاسم يرجع",
+  "visual": "طاولة المطبخ: سكين تكشط الاسم، ولزقة تغطيه، والاسم يرجع على الزجاج وعلى اللزقة.",
+  "assets": [
+   {
+    "id": "bg_kitchen",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_glass",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_knife",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "engraved_name",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "إثبات أن الاسم لا يُمحى ولا يُخفى"
+ },
+ {
+  "id": "S05",
+  "key": "return_rule",
+  "chapter": "القاعدة الأولى",
+  "visual": "باب الدار: الكاسة ترجع لإيد البطل فيذوب الاسم، وتُعطى ثانية فيرجع.",
+  "assets": [
+   {
+    "id": "bg_doorstep",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_glass",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_you",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_umm",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "تثبيت قاعدة الرجوع: الاسم يروح فقط إذا رجع الغرض لإيدك"
+ },
+ {
+  "id": "S06",
+  "key": "collect_list",
+  "chapter": "قائمة العطايا",
+  "visual": "أرضية الغرفة: جاكيت، كتاب، سماعات؛ كل غرض يرجع يذوب اسمه.",
+  "assets": [
+   {
+    "id": "bg_room_night",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "props_pile",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "engraved_name",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الخطة: استرجاع كل العطايا"
+ },
+ {
+  "id": "S07",
+  "key": "envelope",
+  "chapter": "الظرف",
+  "visual": "طاولة المطبخ ليلًا: ظرف أسمر غريب وعلى طرفه «حسن» — لم يخرج من يد البطل.",
+  "assets": [
+   {
+    "id": "bg_kitchen_night",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_envelope",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "engraved_name",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "خاتمة الفصل الأول: شيء لم يُعطَ أبدًا صار عليه الاسم"
+ },
+ {
+  "id": "S08",
+  "key": "mother_envelope",
+  "chapter": "أمك",
+  "visual": "مطبخ الصباح: الأم تتذكر أنها أعطت أم صباح الظرف — الاسم انتقل عبر العطاء.",
+  "assets": [
+   {
+    "id": "bg_kitchen",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_mother",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_you",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_envelope",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "كشف: الاسم ينتقل عبر من استلم منك"
+ },
+ {
+  "id": "S09",
+  "key": "spread_dates",
+  "chapter": "كيس التمر",
+  "visual": "من الشباك ثم خريطة الزقاق: الأم تعطي رغيفًا وكاسة، والاسم يزحف من بيت لبيت.",
+  "assets": [
+   {
+    "id": "bg_map_topdown",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "spread_names",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_mother",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الاسم ينتشر في الحارة كلها"
+ },
+ {
+  "id": "S10",
+  "key": "mother_stops",
+  "chapter": "من عشانا",
+  "visual": "الباب: ولد أم صباح حامل صحن رغيف، والاسم محفور على الرغيف.",
+  "assets": [
+   {
+    "id": "bg_doorstep",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_kid",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_bread",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "engraved_name",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الحارة بدأت ترى الاسم"
+ },
+ {
+  "id": "S11",
+  "key": "shop_law",
+  "chapter": "الضمان",
+  "visual": "دكان أبو صفاء: لوحة قديمة «الاسم على الشي، ضمان» وورقة حساب.",
+  "assets": [
+   {
+    "id": "bg_shop",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_abu_safaa",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_sign_oldlaw",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_bill",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "القاعدة الاجتماعية: صاحب الاسم هو الضامن"
+ },
+ {
+  "id": "S12",
+  "key": "bill_grows",
+  "chapter": "الحساب",
+  "visual": "أوراق حساب تكبر، وأغراض كبيرة تتراكم: كيس سماد، كفر سيارة، باب دكان.",
+  "assets": [
+   {
+    "id": "bg_shop",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_bill",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "props_large",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الثمن يكبر من الشاحن إلى الباب"
+ },
+ {
+  "id": "S13",
+  "key": "zainab_school",
+  "chapter": "زينب",
+  "visual": "ساحة المدرسة: زينب تبكي وتوزّع أقلامها، والاسم عليها.",
+  "assets": [
+   {
+    "id": "bg_schoolyard",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_zainab",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_pencil",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الاسم يوصل إلى المدرسة والأطفال"
+ },
+ {
+  "id": "S14",
+  "key": "forgery_queue",
+  "chapter": "الستامب",
+  "visual": "طابور عند الدكان: علب قديمة تحمل «حسن» مطبوعًا بمكبس لا محفورًا.",
+  "assets": [
+   {
+    "id": "bg_shop",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_abu_safaa",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_stamp",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_boxes",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "التواء: أبو صفاء يزوّر الاسم ويحوّله عملة"
+ },
+ {
+  "id": "S15",
+  "key": "confront_stamp",
+  "chapter": "أبو صفاء",
+  "visual": "مواجهة: أبو صفاء وفي يده الستامب، والبطل أمامه.",
+  "assets": [
+   {
+    "id": "bg_shop",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_abu_safaa",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_you",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_stamp",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "تأكيد وجود مزوّر للاسم"
+ },
+ {
+  "id": "S16",
+  "key": "fake_test",
+  "chapter": "المزوّر لا ينمحي",
+  "visual": "مطبخ: علبة مزوّرة تُرجَّع لإيد البطل — والاسم لا يذوب.",
+  "assets": [
+   {
+    "id": "bg_kitchen",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_box_stamped",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "خاتمة الفصل الثاني: المزوّر لا ينمحي"
+ },
+ {
+  "id": "S17",
+  "key": "collect_true",
+  "chapter": "اثنان وعشرون",
+  "visual": "غرفة: صناديق أغراض راجعة، وعدّاد ٣٠ إلى ٢٢، وثلاثة فراغات.",
+  "assets": [
+   {
+    "id": "bg_room_night",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "props_pile",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "counter_22",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الاسترجاع ينجح جزئيًا: بقي ثلاثة"
+ },
+ {
+  "id": "S18",
+  "key": "inhaler",
+  "chapter": "البخاخ",
+  "visual": "باب أم صباح: بخاخ ربو اسم البطل على علبته، والولد خلفها.",
+  "assets": [
+   {
+    "id": "bg_doorstep",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_umm",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_kid",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_inhaler",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "أول الثلاثة: دواء لا يمكن أخذه"
+ },
+ {
+  "id": "S19",
+  "key": "blank_signature",
+  "chapter": "ورقة بيضة",
+  "visual": "مدرسة: ورقة تسجيل، قلم على سطر فارغ، موظف ينظر.",
+  "assets": [
+   {
+    "id": "bg_school_office",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_paper_blank",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_clerk",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الاسم يبدأ يضيع من صاحبه"
+ },
+ {
+  "id": "S20",
+  "key": "grandmother_ledger",
+  "chapter": "دفتر الحاج",
+  "visual": "بيت الحاج عبود: دفتر أصفر قديم فيه أسماء الحارة.",
+  "assets": [
+   {
+    "id": "bg_room_haj",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_haj",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_ledger",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الكشف: الجدة كان لها نفس الاسم والثمن"
+ },
+ {
+  "id": "S21",
+  "key": "gate",
+  "chapter": "باب الزقاق",
+  "visual": "باب الزقاق الخشبي الكبير: «حسن» محفور بحجم كف؛ ماء وصابون والاسم يزداد عمقًا.",
+  "assets": [
+   {
+    "id": "bg_gate",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_gate_name",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_you",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الاسم على باب الحارة لا يُمحى"
+ },
+ {
+  "id": "S22",
+  "key": "alley_turns",
+  "chapter": "وحدك",
+  "visual": "الحارة واقفة عند الباب ضد البطل، وأبو صفاء يشير.",
+  "assets": [
+   {
+    "id": "bg_gate",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_neighbors",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_abu_safaa",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "البطل يصير وحده"
+ },
+ {
+  "id": "S23",
+  "key": "three_left",
+  "chapter": "ثلاثة أشياء",
+  "visual": "غرفة: ٢٢ غرضًا راجعًا، والقلم يكتب «حسن» مرة أخرى.",
+  "assets": [
+   {
+    "id": "bg_room_night",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_paper_blank",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "props_pile",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الاسم يرجع جزئيًا، والثلاثة الباقية تحدّد المصير"
+ },
+ {
+  "id": "S24",
+  "key": "decision",
+  "chapter": "القرار",
+  "visual": "باب الزقاق من بعيد: البطل يوقّع على ورقة باردة، لا شيء يظهر.",
+  "assets": [
+   {
+    "id": "bg_gate",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_paper_blank",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_you",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "خاتمة الفصل الثالث: القرار المكلف"
+ },
+ {
+  "id": "S25",
+  "key": "test_fake_true",
+  "chapter": "الفرق",
+  "visual": "حارة: جيران يرجعون الأغراض، والفرق بين الحقيقي والمزوّر يظهر.",
+  "assets": [
+   {
+    "id": "bg_street_night",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_neighbors",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "props_pile",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الفرق بين الحقيقي والمزوّر يصير معلومًا"
+ },
+ {
+  "id": "S26",
+  "key": "shop_sign_down",
+  "chapter": "اللوحة",
+  "visual": "دكان أبو صفاء: لوحته تنزل، ولوحة جديدة: «بلا أسماء، بلا حساب».",
+  "assets": [
+   {
+    "id": "bg_shop",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_haj",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_sign_newlaw",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "نهاية المزوّر"
+ },
+ {
+  "id": "S27",
+  "key": "mother_window",
+  "chapter": "أمك وزينب",
+  "visual": "بيت: الأم عند الشباك، وزينب وزملاؤها في المدرسة.",
+  "assets": [
+   {
+    "id": "bg_kitchen",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_mother",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "bg_schoolyard",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_zainab",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "العائلة تجد معنى لما بقي"
+ },
+ {
+  "id": "S28",
+  "key": "exam_blank",
+  "chapter": "يوم الامتحان",
+  "visual": "قاعة امتحان: ورقة حضور فيها «الطالب: فراغ».",
+  "assets": [
+   {
+    "id": "bg_school_office",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_paper_blank",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_teacher",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "ثمن القرار: بلا اسم لا امتحان"
+ },
+ {
+  "id": "S29",
+  "key": "alley_paper",
+  "chapter": "ورقة الحارة",
+  "visual": "الباب: الحاج عبود يمد ورقة من ١٥ بيت؛ المدرّس يقرأ «مسموح».",
+  "assets": [
+   {
+    "id": "bg_school_office",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_haj",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_teacher",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_paper_houses",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الحارة تصير هي الاسم"
+ },
+ {
+  "id": "S30",
+  "key": "gate_signature",
+  "chapter": "توقيع",
+  "visual": "باب الزقاق: أسماء الحارة تمر من تحت الاسم المحفور.",
+  "assets": [
+   {
+    "id": "bg_gate",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "char_neighbors",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "الاسم صار توقيع الحارة"
+ },
+ {
+  "id": "S31",
+  "key": "photo_twist",
+  "chapter": "الحجية",
+  "visual": "طاولة ليلية: ظرف ثانٍ وصورة قديمة للجدة عند الباب وعليه «الحجية».",
+  "assets": [
+   {
+    "id": "bg_kitchen_night",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_envelope",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_old_photo",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "كشف نهائي: الجدة كانت قبله"
+ },
+ {
+  "id": "S32",
+  "key": "final_question",
+  "chapter": "السؤال",
+  "visual": "الزقاق: رغيف، دوا، بخاخ، باب؛ وورقة بيضاء بيد البطل، ثم السؤال الكبير.",
+  "assets": [
+   {
+    "id": "bg_street_night",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "prop_paper_blank",
+    "status": "ready — original code-drawn vector"
+   },
+   {
+    "id": "end_card",
+    "status": "ready — original code-drawn vector"
+   }
+  ],
+  "story_change": "سؤال ختامي: ماذا تعطي، وماذا تتراجع عنه؟"
+ }
+]
