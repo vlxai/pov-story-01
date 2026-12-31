@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Generate the 30s pilot voice track with edge-tts, per-speaker cast,
-word-level timings, a merged 48k stereo wav and an SRT."""
+word-level timings, a merged 48k wav and an SRT. Trims silence per phrase."""
 import asyncio, json, os, subprocess, wave
 import numpy as np
 import edge_tts
@@ -22,7 +22,8 @@ def ff(src, dst):
 
 async def synth(ph, out_mp3):
     v = voices[ph["speaker"]]
-    comm = edge_tts.Communicate(ph["text"], v["voice"], rate=v.get("rate", "+0%"), pitch=v.get("pitch", "+0Hz"))
+    comm = edge_tts.Communicate(ph["text"], v["voice"], rate=v.get("rate", "+0%"),
+                                pitch=v.get("pitch", "+0Hz"), boundary="WordBoundary")
     words = []
     with open(out_mp3, "wb") as f:
         async for ch in comm.stream():
@@ -41,6 +42,15 @@ def read_wav(path):
     return sr, a
 
 
+def trim(a, sr):
+    idx = np.where(np.abs(a.astype(np.int32)) > 500)[0]
+    if len(idx) == 0:
+        return a, 0.0
+    s = max(0, idx[0] - int(0.03 * sr))
+    e = min(len(a), idx[-1] + int(0.06 * sr))
+    return a[s:e], s / sr
+
+
 async def main():
     tmp = os.path.join(PILOT, "_tmp")
     os.makedirs(tmp, exist_ok=True)
@@ -51,11 +61,13 @@ async def main():
         words = await synth(ph, mp3)
         ff(mp3, wav)
         sr, a = read_wav(wav)
+        a, off = trim(a, sr)
+        words = [{"w": x["w"], "start": max(0.0, x["start"] - off), "end": max(0.05, x["end"] - off)} for x in words]
         parts.append((ph, words, a))
         print(ph["id"], ph["speaker"], round(len(a) / sr, 2), "s", len(words), "words", flush=True)
 
-    t = float(cfg.get("lead", 0.6))
-    total_est = t + sum(len(a) / SR for _, _, a in parts) + sum(p.get("gap", 0.25) for p, _, _ in parts) + cfg.get("tail", 1.0)
+    t = float(cfg.get("lead", 0.5))
+    total_est = t + sum(len(a) / SR for _, _, a in parts) + sum(p.get("gap", 0.25) for p, _, _ in parts) + cfg.get("tail", 0.8)
     buf = np.zeros(int(round(total_est * SR)) + SR, dtype=np.float32)
     out_phrases = []
     for i, (ph, words, a) in enumerate(parts):
@@ -63,11 +75,11 @@ async def main():
         end = start + len(a) / SR
         s0 = int(round(start * SR))
         buf[s0:s0 + len(a)] += a.astype(np.float32)
-        w2 = [{"w": x["w"], "start": round(start + x["start"], 3), "end": round(start + x["end"], 3)} for x in words]
+        w2 = [{"w": x["w"], "start": round(start + x["start"], 3), "end": round(start + min(x["end"], len(a) / SR), 3)} for x in words]
         out_phrases.append({"id": ph["id"], "speaker": ph["speaker"], "text": ph["text"],
                             "start": round(start, 3), "end": round(end, 3), "words": w2})
         t = end + float(ph.get("gap", 0.25))
-    total = t - float(phrases[-1].get("gap", 0.25)) + float(cfg.get("tail", 1.0))
+    total = t - float(phrases[-1].get("gap", 0.25)) + float(cfg.get("tail", 0.8))
     n = int(round(total * SR))
     buf = buf[:n]
     buf = np.clip(buf, -32000, 32000).astype(np.int16)
@@ -78,7 +90,7 @@ async def main():
     subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", raw_wav,
                     "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "2",
                     "-c:a", "libmp3lame", "-b:a", "192k", out_mp3], check=True)
-    timing = {"voice_engine": "edge-tts", "voices": voices, "lead": cfg.get("lead", 0.6),
+    timing = {"voice_engine": "edge-tts", "voices": voices, "lead": cfg.get("lead", 0.5),
               "total": round(total, 3), "phrases": out_phrases}
     json.dump(timing, open(os.path.join(PILOT, "voice_timing.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
