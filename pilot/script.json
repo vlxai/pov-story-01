@@ -1,26 +1,25 @@
 {
   "title": "ماذا لو انطبع اسمك على كل شيء تعطيه؟ — معاينة 30 ثانية",
   "voices": {
-    "narrator": {"voice": "ar-SA-HamedNeural", "rate": "+14%", "pitch": "+0Hz"},
-    "omar": {"voice": "ar-IQ-BasselNeural", "rate": "+8%", "pitch": "-2Hz"},
-    "umm": {"voice": "ar-IQ-RanaNeural", "rate": "+8%", "pitch": "+2Hz"}
+    "narrator": {"voice": "ar-SA-HamedNeural", "rate": "+20%", "pitch": "+0Hz"},
+    "omar": {"voice": "ar-IQ-BasselNeural", "rate": "+12%", "pitch": "-2Hz"},
+    "umm": {"voice": "ar-IQ-RanaNeural", "rate": "+12%", "pitch": "+2Hz"}
   },
-  "lead": 0.5,
-  "tail": 0.9,
+  "lead": 0.4,
+  "tail": 0.8,
   "phrases": [
-    {"id": "P01", "speaker": "narrator", "text": "العاشرةُ ليلًا.", "gap": 0.3},
-    {"id": "P02", "speaker": "narrator", "text": "صورةٌ من ابنِ عمِّك: شاحنُك، وعليه اسمُك.", "gap": 0.25},
-    {"id": "P03", "speaker": "narrator", "text": "قلتَ: مزحة.", "gap": 0.3},
-    {"id": "P04", "speaker": "narrator", "text": "أعطيتَ صديقَك قلمَك.", "gap": 0.25},
-    {"id": "P05", "speaker": "narrator", "text": "بعدَ ساعةٍ عاد… وعلى جانبِه الاسمُ نفسُه.", "gap": 0.3},
-    {"id": "P06", "speaker": "omar", "text": "واللهِ ما كتبتُه!", "gap": 0.35},
-    {"id": "P07", "speaker": "narrator", "text": "جرّبتَ كاسةَ شاي.", "gap": 0.25},
-    {"id": "P08", "speaker": "narrator", "text": "أعطيتَها أمَّ صباح… وطلعَ الاسمُ على الزجاج.", "gap": 0.25},
-    {"id": "P09", "speaker": "umm", "text": "شوفي! اسمُك على الكاسة!", "gap": 0.35},
-    {"id": "P10", "speaker": "narrator", "text": "كشطتَ الاسمَ بالسكين… فرجعَ أوضح.", "gap": 0.3},
-    {"id": "P11", "speaker": "narrator", "text": "ولمّا رجّعتَ الكاسة… ذابَ مثلَ الملح.", "gap": 0.3},
-    {"id": "P12", "speaker": "narrator", "text": "فهمتَ القاعدة: يُمحى فقط إذا رجعَ إليك.", "gap": 0.4},
-    {"id": "P13", "speaker": "narrator", "text": "لكن على الطاولة… ظرفٌ لم تعطِه لأحد.", "gap": 0.3},
-    {"id": "P14", "speaker": "narrator", "text": "وعليه اسمُك. فمَن كتبَه؟", "gap": 0.2}
+    {"id": "P01", "speaker": "narrator", "text": "العاشرةُ ليلًا.", "gap": 0.25},
+    {"id": "P02", "speaker": "narrator", "text": "صورةٌ من ابنِ عمِّك: شاحنُك وعليه اسمُك.", "gap": 0.25},
+    {"id": "P03", "speaker": "narrator", "text": "أعطيتَ صديقَك قلمَك.", "gap": 0.25},
+    {"id": "P04", "speaker": "narrator", "text": "بعدَ ساعةٍ عاد… وعلى جانبِه الاسمُ.", "gap": 0.25},
+    {"id": "P05", "speaker": "omar", "text": "واللهِ ما كتبتُه!", "gap": 0.3},
+    {"id": "P06", "speaker": "narrator", "text": "جرّبتَ كاسةَ شاي، فأعطيتَها أمَّ صباح.", "gap": 0.25},
+    {"id": "P07", "speaker": "narrator", "text": "طلعَ الاسمُ على الزجاج.", "gap": 0.25},
+    {"id": "P08", "speaker": "umm", "text": "شوفي! اسمُك على الكاسة!", "gap": 0.3},
+    {"id": "P09", "speaker": "narrator", "text": "كشطتَه بالسكين… فرجعَ أوضح.", "gap": 0.25},
+    {"id": "P10", "speaker": "narrator", "text": "رجّعتَ الكاسة… فذابَ مثلَ الملح.", "gap": 0.3},
+    {"id": "P11", "speaker": "narrator", "text": "يُمحى فقط إذا رجعَ إليك.", "gap": 0.4},
+    {"id": "P12", "speaker": "narrator", "text": "لكن على الطاولة… ظرفٌ لم تعطِه لأحد.", "gap": 0.25},
+    {"id": "P13", "speaker": "narrator", "text": "وعليه اسمُك. فمَن كتبَه؟", "gap": 0.2}
   ]
 }
