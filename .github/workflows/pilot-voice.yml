@@ -1,0 +1,31 @@
+name: pilot-voice
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: deps
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install edge-tts numpy
+      - name: generate voice
+        run: python pilot/tts_pilot.py
+      - name: commit outputs
+        run: |
+          git config user.name "pov-episode-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf pilot/_tmp
+          git add pilot/script.json pilot/tts_pilot.py pilot/voice.mp3 pilot/voice_raw.wav pilot/voice_timing.json pilot/pilot.srt
+          git commit -m "Pilot 30s voice + timings" || echo "nothing to commit"
+          git push
