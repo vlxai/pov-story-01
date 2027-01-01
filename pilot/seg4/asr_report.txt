@@ -1,0 +1,4 @@
+words_ref=59 words_hyp=59 diff_ratio=0.051
+replace: REF[نحاسيه] HYP[النحاسيه]
+replace: REF[مددت] HYP[مدت]
+replace: REF[كف] HYP[كفي]
