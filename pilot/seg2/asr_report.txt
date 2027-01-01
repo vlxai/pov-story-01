@@ -1,9 +1,9 @@
-words_ref=56 words_hyp=55 diff_ratio=0.189
-replace: REF[ببطء] HYP[ببطق]
+words_ref=57 words_hyp=57 diff_ratio=0.158
 replace: REF[وسطها] HYP[وصتها]
-replace: REF[هات اشوف] HYP[هاتئ شوف]
 replace: REF[الاسم] HYP[لسم]
-replace: REF[عني] HYP[عنيه]
+replace: REF[كفه] HYP[كثه]
+replace: REF[كفه] HYP[كثه]
 replace: REF[والاسم] HYP[ولسم]
-replace: REF[الي الباب] HYP[الالداد]
-replace: REF[ستلمس يده] HYP[انست المسويده]
+replace: REF[الباب] HYP[الداب]
+replace: REF[فكم] HYP[فكن]
+replace: REF[ستلمس يده] HYP[انست المسويد]
