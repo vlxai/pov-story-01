@@ -1,0 +1,26 @@
+{
+  "title": "ماذا لو انطبع اسمك على كل شيء تعطيه؟ — المقطع الثالث (30ث)",
+  "voices": {
+    "narrator": {"voice": "ar-SA-HamedNeural", "rate": "+24%", "pitch": "+0Hz"},
+    "neighbor": {"voice": "ar-IQ-BasselNeural", "rate": "+8%", "pitch": "-10Hz"},
+    "stranger": {"voice": "ar-IQ-BasselNeural", "rate": "+18%", "pitch": "+5Hz"}
+  },
+  "lead": 0.24,
+  "tail": 0.5,
+  "phrases": [
+    {"id": "R01", "speaker": "narrator", "text": "مَشَى الْجَارُ إِلَى دُكَّانِ الْحَيِّ.", "rate": "+18%", "pitch": "-2Hz", "gap": 0.2},
+    {"id": "R02", "speaker": "narrator", "text": "لَامَسَ يَدَ الْبَائِعِ،", "rate": "+16%", "pitch": "+0Hz", "gap": 0.16},
+    {"id": "R03", "speaker": "narrator", "text": "فَانْتَقَلَ الاسْمُ.", "rate": "+10%", "pitch": "-4Hz", "gap": 0.34},
+    {"id": "R04", "speaker": "narrator", "text": "بَعْدَ سَاعَةٍ، كُلُّ رَغِيفٍ عَلَيْهِ اسْمُكَ.", "rate": "+26%", "pitch": "+0Hz", "gap": 0.26},
+    {"id": "R05", "speaker": "narrator", "text": "لَا يَشْتَرُونَ خُبْزًا… يَشْتَرُونَ اسْمَكَ.", "rate": "+12%", "pitch": "-2Hz", "gap": 0.3},
+    {"id": "R06", "speaker": "neighbor", "text": "أَنَا بَسْ صَافَحْتُهُ!", "rate": "+14%", "pitch": "-10Hz", "gap": 0.26},
+    {"id": "R07", "speaker": "narrator", "text": "عِنْدَ الْمَغْرِبِ، نِصْفُ الْحَيِّ يَحْمِلُهُ.", "rate": "+18%", "pitch": "-2Hz", "gap": 0.3},
+    {"id": "R08", "speaker": "narrator", "text": "ثُمَّ طَرَقَ الْبَابَ رَجُلٌ غَرِيبٌ.", "rate": "+20%", "pitch": "+0Hz", "gap": 0.18},
+    {"id": "R09", "speaker": "narrator", "text": "لَمْ تُعْطِهِ شَيْئًا قَطُّ.", "rate": "+8%", "pitch": "-3Hz", "gap": 0.3},
+    {"id": "R10", "speaker": "narrator", "text": "رَفَعَ كَفَّهُ…", "rate": "+2%", "pitch": "-3Hz", "gap": 0.32},
+    {"id": "R11", "speaker": "narrator", "text": "وَعَلَيْهَا اسْمُكَ.", "rate": "+4%", "pitch": "-4Hz", "gap": 0.3},
+    {"id": "R12", "speaker": "stranger", "text": "وَاللهِ مَا أَدْرِي مِنْ أَيْنَ جَاءَنِي!", "rate": "+18%", "pitch": "+5Hz", "gap": 0.3},
+    {"id": "R13", "speaker": "narrator", "text": "فَمَنْ أَعْطَاهُ اسْمُكَ؟", "rate": "+6%", "pitch": "-2Hz", "gap": 0.34},
+    {"id": "R14", "speaker": "narrator", "text": "وَأَنْتَ لَمْ تُعْطِهِ شَيْئًا… بَعْدُ.", "rate": "+0%", "pitch": "-3Hz", "gap": 0.45}
+  ]
+}
