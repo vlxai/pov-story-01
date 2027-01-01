@@ -1,0 +1,26 @@
+{
+  "title": "ماذا لو انطبع اسمك على كل شيء تعطيه؟ — المقطع الرابع (30ث)",
+  "voices": {
+    "narrator": {"voice": "ar-SA-HamedNeural", "rate": "+24%", "pitch": "+0Hz"},
+    "stranger": {"voice": "ar-IQ-BasselNeural", "rate": "+18%", "pitch": "+5Hz"}
+  },
+  "lead": 0.24,
+  "tail": 0.5,
+  "phrases": [
+    {"id": "S01", "speaker": "narrator", "text": "لَمْ يَكُنْ يَكْذِبُ.", "rate": "+14%", "pitch": "-2Hz", "gap": 0.18},
+    {"id": "S02", "speaker": "narrator", "text": "فِي يَدِهِ الْأُخْرَى…", "rate": "+18%", "pitch": "+0Hz", "gap": 0.14},
+    {"id": "S03", "speaker": "narrator", "text": "عُمْلَةٌ نُحَاسِيَّةٌ قَدِيمَةٌ.", "rate": "+14%", "pitch": "+0Hz", "gap": 0.22},
+    {"id": "S04", "speaker": "narrator", "text": "عَلَيْهَا اسْمُكَ، مَحْفُورٌ.", "rate": "+8%", "pitch": "-3Hz", "gap": 0.34},
+    {"id": "S05", "speaker": "narrator", "text": "أَعْطَيْتَهَا لِوَلَدٍ فِي الْمَدْرَسَةِ،", "rate": "+22%", "pitch": "+0Hz", "gap": 0.14},
+    {"id": "S06", "speaker": "narrator", "text": "قَبْلَ عَشْرِ سَنَوَاتٍ.", "rate": "+4%", "pitch": "-3Hz", "gap": 0.30},
+    {"id": "S07", "speaker": "narrator", "text": "تَنَاقَلَتْهَا الْأَيْدِي،", "rate": "+16%", "pitch": "+0Hz", "gap": 0.16},
+    {"id": "S08", "speaker": "narrator", "text": "وَكُلُّ مَنْ أَخَذَهَا… أَخَذَ الاسْمَ.", "rate": "+10%", "pitch": "-2Hz", "gap": 0.34},
+    {"id": "S09", "speaker": "stranger", "text": "وَاحِدٌ فِي الْبَازَارِ أَعْطَانِي إِيَّاهَا!", "rate": "+18%", "pitch": "+5Hz", "gap": 0.28},
+    {"id": "S10", "speaker": "narrator", "text": "فَخَرَجَ اسْمُكَ مِنَ الْحَيِّ… إِلَى الْمَدِينَةِ.", "rate": "+18%", "pitch": "+0Hz", "gap": 0.26},
+    {"id": "S11", "speaker": "narrator", "text": "فِي السُّوقِ، صَارَ الاسْمُ سِلْعَةً.", "rate": "+12%", "pitch": "-2Hz", "gap": 0.30},
+    {"id": "S12", "speaker": "narrator", "text": "مَدَدْتَ يَدَكَ لِتَأْخُذَ الْعُمْلَةَ،", "rate": "+22%", "pitch": "+0Hz", "gap": 0.14},
+    {"id": "S13", "speaker": "narrator", "text": "فَذَابَ الاسْمُ عَنْهَا…", "rate": "+2%", "pitch": "-3Hz", "gap": 0.28},
+    {"id": "S14", "speaker": "narrator", "text": "لَكِنَّهُ بَقِيَ عَلَى كُلِّ كَفٍّ.", "rate": "+8%", "pitch": "-3Hz", "gap": 0.34},
+    {"id": "S15", "speaker": "narrator", "text": "فَمَنْ يُعِيدُ إِلَيْكَ كُلَّ الْأَيْدِي؟", "rate": "-2%", "pitch": "-2Hz", "gap": 0.45}
+  ]
+}
