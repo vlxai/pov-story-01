@@ -9,17 +9,19 @@ permissions:
 jobs:
   voice:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - name: deps
+        timeout-minutes: 5
         run: |
-          sudo apt-get update && sudo apt-get install -y ffmpeg
-          pip install edge-tts numpy faster-whisper
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q edge-tts numpy faster-whisper "av==12.3.0"
       - name: generate voice seg3
+        timeout-minutes: 8
         run: python pilot/seg3/tts_seg3.py
       - name: commit outputs
         run: |
