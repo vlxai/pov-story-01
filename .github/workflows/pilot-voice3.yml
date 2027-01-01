@@ -1,0 +1,44 @@
+name: pilot-voice3
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: deps
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install edge-tts numpy faster-whisper
+      - name: generate voice seg3
+        run: python pilot/seg3/tts_seg3.py
+      - name: commit outputs
+        run: |
+          git config user.name "pov-episode-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf pilot/seg3/_tmp
+          git add pilot/seg3
+          git commit -m "Pilot seg3 voice: timing + ASR" || echo "nothing to commit"
+          git push
+      - name: Upload outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: seg3-voice-${{ github.run_number }}
+          path: |
+            pilot/seg3/voice_raw.wav
+            pilot/seg3/voice_timing.json
+            pilot/seg3/voice.mp3
+            pilot/seg3/seg3.srt
+            pilot/seg3/asr.txt
+            pilot/seg3/asr_report.txt
+          retention-days: 30
+          if-no-files-found: warn
