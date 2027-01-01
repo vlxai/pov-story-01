@@ -8,7 +8,7 @@
   "tail": 0.55,
   "phrases": [
     {"id": "Q01", "speaker": "narrator", "text": "فَتَحْتَ الظَّرْفَ،", "rate": "+18%", "pitch": "-2Hz", "gap": 0.30},
-    {"id": "Q02", "speaker": "narrator", "text": "بِبُطْءٍ.", "rate": "+2%", "pitch": "-4Hz", "gap": 0.34},
+    {"id": "Q02", "speaker": "narrator", "text": "عَلَى مَهْلٍ.", "rate": "+2%", "pitch": "-4Hz", "gap": 0.34},
     {"id": "Q03", "speaker": "narrator", "text": "بِدَاخِلِهِ وَرَقَةٌ وَاحِدَةٌ.", "rate": "+24%", "pitch": "+0Hz", "gap": 0.18},
     {"id": "Q04", "speaker": "narrator", "text": "وَفِي وَسَطِهَا اسْمُكَ،", "rate": "+14%", "pitch": "+0Hz", "gap": 0.20},
     {"id": "Q05", "speaker": "narrator", "text": "بِخَطِّ يَدِكَ.", "rate": "+0%", "pitch": "-4Hz", "gap": 0.40},
@@ -22,12 +22,12 @@
     {"id": "Q13", "speaker": "narrator", "text": "لَكِنَّ عَلَى كَفِّهِ،", "rate": "+16%", "pitch": "+0Hz", "gap": 0.26},
     {"id": "Q14", "speaker": "narrator", "text": "بَقِيَ أَثَرٌ.", "rate": "+8%", "pitch": "-3Hz", "gap": 0.22},
     {"id": "Q15", "speaker": "narrator", "text": "اسْمُكَ، مَحْفُورٌ عَلَى جِلْدِهِ.", "rate": "+8%", "pitch": "-4Hz", "gap": 0.32},
-    {"id": "Q16", "speaker": "sajjad", "text": "شيله عنّي!", "rate": "+18%", "pitch": "+6Hz", "gap": 0.18},
+    {"id": "Q16", "speaker": "sajjad", "text": "شِيلْهُ عَنِّي!", "rate": "+18%", "pitch": "+6Hz", "gap": 0.18},
     {"id": "Q17", "speaker": "narrator", "text": "مَسَحَ كَفَّهُ بِثَوْبِهِ،", "rate": "+26%", "pitch": "+0Hz", "gap": 0.16},
     {"id": "Q18", "speaker": "narrator", "text": "وَالاسْمُ ثَابِتٌ.", "rate": "+8%", "pitch": "-3Hz", "gap": 0.34},
-    {"id": "Q19", "speaker": "narrator", "text": "وَفِي الطَّرِيقِ إِلَى الْبَابِ،", "rate": "+18%", "pitch": "+0Hz", "gap": 0.26},
+    {"id": "Q19", "speaker": "narrator", "text": "وَفِي الطَّرِيقِ إِلَى الْبَابِ،", "rate": "+12%", "pitch": "+0Hz", "gap": 0.26},
     {"id": "Q20", "speaker": "narrator", "text": "سَلَّمَ عَلَى جَارِكَ.", "rate": "+20%", "pitch": "+0Hz", "gap": 0.40},
-    {"id": "Q21", "speaker": "narrator", "text": "فَكَمْ يَدٍ سَتَلْمَسُ يَدَهُ…", "rate": "+10%", "pitch": "-2Hz", "gap": 0.36},
+    {"id": "Q21", "speaker": "narrator", "text": "فَكَمْ يَدٍ سَتَلْمَسُ يَدَهُ…", "rate": "+2%", "pitch": "-2Hz", "gap": 0.36},
     {"id": "Q22", "speaker": "narrator", "text": "بَعْدَكَ؟", "rate": "-2%", "pitch": "+2Hz", "gap": 0.45}
   ]
 }
