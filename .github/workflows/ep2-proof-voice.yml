@@ -1,0 +1,36 @@
+name: ep2-proof-voice
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: deps
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q edge-tts
+      - name: tts
+        run: python pilot/ep2proof/tts_proof.py
+      - name: commit outputs
+        run: |
+          git config user.name "pov-episode-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pilot/ep2proof/out
+          git commit -m "ep2 proof voice (edge-tts)" || echo "nothing to commit"
+          git push
+      - name: upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ep2-proof-voice-${{ github.run_number }}
+          path: pilot/ep2proof/out
+          retention-days: 30
