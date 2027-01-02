@@ -1,0 +1,112 @@
+[
+ {
+  "id": "L01",
+  "role": "narrator",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "-4%",
+  "text": "في ليلة من ليالي كانون، وقفت أمام باب بيت أمك.",
+  "caption": "في ليلة من ليالي كانون، وقفت أمام باب بيت أمك.",
+  "dur": 5.424,
+  "file": "L01.mp3"
+ },
+ {
+  "id": "L02",
+  "role": "narrator",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "-4%",
+  "text": "طرقت الباب.",
+  "caption": "طرقت الباب.",
+  "dur": 2.16,
+  "file": "L02.mp3"
+ },
+ {
+  "id": "L03",
+  "role": "mom",
+  "voice": "ar-IQ-RanaNeural",
+  "rate": "-6%",
+  "text": "منو؟",
+  "caption": "منو؟",
+  "dur": 1.872,
+  "file": "L03.mp3"
+ },
+ {
+  "id": "L04",
+  "role": "you",
+  "voice": "ar-IQ-BasselNeural",
+  "rate": "-2%",
+  "text": "أنا… ماشي. أشوفك بكرة، إن شاء الله.",
+  "caption": "أنا… ماشي. أشوفك بكرة، إن شاء الله.",
+  "dur": 6.048,
+  "file": "L04.mp3"
+ },
+ {
+  "id": "L05",
+  "role": "mom",
+  "voice": "ar-IQ-RanaNeural",
+  "rate": "-10%",
+  "text": "بكرة.",
+  "caption": "بكرة.",
+  "dur": 1.872,
+  "file": "L05.mp3"
+ },
+ {
+  "id": "L06",
+  "role": "narrator",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "-6%",
+  "text": "ولم تفتح الباب.",
+  "caption": "ولم تفتح الباب.",
+  "dur": 2.52,
+  "file": "L06.mp3"
+ },
+ {
+  "id": "L07",
+  "role": "narrator",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "-4%",
+  "text": "لماذا؟",
+  "caption": "لماذا؟",
+  "dur": 1.872,
+  "file": "L07.mp3"
+ },
+ {
+  "id": "L08",
+  "role": "narrator",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "-4%",
+  "text": "لأنك قلت بكرة، للمرة المائة.",
+  "caption": "لأنك قلت «بكرة» للمرة المائة.",
+  "dur": 3.84,
+  "file": "L08.mp3"
+ },
+ {
+  "id": "L09",
+  "role": "narrator",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "-6%",
+  "text": "وهذه قصتك.",
+  "caption": "وهذه قصتك.",
+  "dur": 2.712,
+  "file": "L09.mp3"
+ },
+ {
+  "id": "L10",
+  "role": "narrator",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "-4%",
+  "text": "قبل أربعة أشهر، في بازار الموصل القديم، مدّ لك أبو يوسف دفتراً. مائة ورقة.",
+  "caption": "قبل أربعة أشهر، في بازار الموصل القديم، مدّ لك أبو يوسف دفتراً… مائة ورقة.",
+  "dur": 8.928,
+  "file": "L10.mp3"
+ },
+ {
+  "id": "L11",
+  "role": "narrator",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "-4%",
+  "text": "كل مرة تقول بكرة، تنحرق ورقة.",
+  "caption": "كل مرة تقول «بكرة»… تنحرق ورقة.",
+  "dur": 4.104,
+  "file": "L11.mp3"
+ }
+]
